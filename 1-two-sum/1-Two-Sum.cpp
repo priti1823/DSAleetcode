@@ -4,16 +4,16 @@ public:
         vector<int>ans;
         for(int i=0;i<nums.size()-1;i++)
         {
-            for(int j=i+1;j<nums.size();j++)
+            for(int k=i+1;k<nums.size();k++)
             {
-                if(nums[i]+nums[j]==target)
+                if(nums[i]+nums[k]==target)
                 {
                     ans.push_back(i);
-                    ans.push_back(j);
+                    ans.push_back(k);
                     break;
                 }
             }
         }
-        return ans;
+            return ans;
     }
 };
